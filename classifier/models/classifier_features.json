@@ -1,0 +1,10 @@
+{
+  "feature_columns": [
+    "SepalLengthCm",
+    "SepalWidthCm",
+    "PetalLengthCm",
+    "PetalWidthCm",
+    "PetalLength_to_Width",
+    "SepalLength_to_Width"
+  ]
+}

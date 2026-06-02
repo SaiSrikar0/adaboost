@@ -1,0 +1,13 @@
+{
+  "feature_columns": [
+    "HouseAge",
+    "AveRooms",
+    "AveBedrms",
+    "Population",
+    "AveOccup",
+    "Latitude",
+    "Longitude",
+    "Rooms_per_Occupant",
+    "Households_est"
+  ]
+}
